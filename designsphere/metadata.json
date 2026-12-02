@@ -1,0 +1,6 @@
+{
+  "name": "DesignSphere",
+  "description": "Global graphic T-shirt design store featuring original English typography, streetwear artwork, and artistic illustrations. Art That Speaks. Style That Moves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
